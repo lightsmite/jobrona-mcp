@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.jobrona/jobrona",
+  "title": "Jobrona",
+  "description": "Search 8M+ live jobs, match resumes with no sign-in, check salaries & auto-apply via ATS.",
+  "version": "1.2.2",
+  "websiteUrl": "https://app.jobrona.com/chatgpt-claude",
+  "repository": {
+    "url": "https://github.com/lightsmite/jobrona-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://app.jobrona.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.jobrona.com/mcp"
+    }
+  ]
+}
