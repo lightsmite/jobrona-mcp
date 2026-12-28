@@ -1,0 +1,49 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "jobrona",
+  "version": "1.2.2",
+  "description": "Search 8M+ live jobs across direct company ATS boards, match resumes, benchmark salaries, and queue applications via remote MCP.",
+  "author": {
+    "name": "Jobrona",
+    "email": "support@jobrona.com",
+    "url": "https://app.jobrona.com"
+  },
+  "homepage": "https://app.jobrona.com/chatgpt-claude",
+  "repository": "https://github.com/lightsmite/jobrona-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "jobs",
+    "career",
+    "ats",
+    "salary",
+    "resume",
+    "codex"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Jobrona",
+        "shortDescription": "Search 8M+ live ATS jobs, salaries & resume match",
+        "longDescription": "Jobrona searches over 8 million live job openings pulled directly from company ATS boards worldwide (44 MCP tools). Public job search, company insights, and salary benchmarks require zero authentication; optional OAuth 2.1 DCR unlocks resume matching and saved application pipelines.",
+        "developerName": "Jobrona",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://app.jobrona.com/chatgpt-claude",
+        "privacyPolicyURL": "https://app.jobrona.com/legal/privacy",
+        "termsOfServiceURL": "https://app.jobrona.com/legal/terms",
+        "defaultPrompt": [
+          "Find remote senior backend Rust or Go jobs in Europe posted directly on company ATS boards",
+          "Benchmark median salaries for Staff Product Engineers in London",
+          "Show active engineering openings at Stripe or Linear"
+        ],
+        "brandColor": "#0F172A",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
