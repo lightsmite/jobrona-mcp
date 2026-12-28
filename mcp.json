@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jobrona": {
+      "type": "streamable-http",
+      "url": "https://app.jobrona.com/mcp"
+    }
+  }
+}
